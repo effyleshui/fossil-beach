@@ -1,0 +1,10 @@
+{
+  "name": "fossil-beach-painted",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check main.js && node --check fossils.js && node --check world-math.js && node --check drawing-grain.js"
+  }
+}
